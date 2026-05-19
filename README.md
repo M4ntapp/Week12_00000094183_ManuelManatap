@@ -10,6 +10,8 @@ Modifikasi dari Week 11 — menambahkan notifikasi saat data berhasil/gagal disi
 ### 1. Install dependencies
 ```bash
 npm install --legacy-peer-deps
+or 
+npm install
 ```
 
 ### 2. Buat file `.env` di root project
@@ -24,3 +26,13 @@ npx expo start
 ```
 - Tekan **s** untuk switch ke Expo Go mode
 - Scan QR code dengan aplikasi **Expo Go** di HP
+
+### 4. Build APK (Android)
+```bash
+eas build --profile development --platform android
+```
+- Tunggu build selesai
+- Download APK dari link yang muncul di terminal atau di expo.dev
+- Install APK di HP Android
+- Jalankan `npx expo start --dev-client`
+- Scan QR code dengan APK yang sudah diinstall
