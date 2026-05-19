@@ -1,10 +1,15 @@
-# Week 11 – Manuel Manatap (00000094183)
+# Week 12 – Manuel Manatap (00000094183)
+## Push Notifications with Expo & Firebase
+
+Modifikasi dari Week 11 — menambahkan notifikasi saat data berhasil/gagal disimpan ke Supabase, lengkap dengan Latitude dan Longitude.
+
+---
 
 ## Cara Menjalankan
 
 ### 1. Install dependencies
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
 ### 2. Buat file `.env` di root project
@@ -17,4 +22,5 @@ EXPO_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_RlJaRV01ZHD9MxVvr1d9jw_J3TzPlGL
 ```bash
 npx expo start
 ```
-Scan QR code dengan **Expo Go** di HP.
+- Tekan **s** untuk switch ke Expo Go mode
+- Scan QR code dengan aplikasi **Expo Go** di HP
