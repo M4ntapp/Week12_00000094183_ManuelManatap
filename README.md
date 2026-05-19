@@ -28,11 +28,23 @@ npx expo start
 - Scan QR code dengan aplikasi **Expo Go** di HP
 
 ### 4. Build APK (Android)
+Install EAS CLI:
+```bash
+npm install -g eas-cli
+```
+Login ke akun Expo:
+```bash
+eas login
+```
+Build APK:
 ```bash
 eas build --profile development --platform android
 ```
 - Tunggu build selesai
 - Download APK dari link yang muncul di terminal atau di expo.dev
 - Install APK di HP Android
-- Jalankan `npx expo start --dev-client`
+- Jalankan dev server:
+```bash
+npx expo start --dev-client
+```
 - Scan QR code dengan APK yang sudah diinstall
