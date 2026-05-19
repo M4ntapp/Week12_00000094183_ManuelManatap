@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "909021814556",
+    "project_id": "week12-notifications",
+    "storage_bucket": "week12-notifications.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909021814556:android:0d225bc502c1cd8265e4d9",
+        "android_client_info": {
+          "package_name": "com.manuelmanatap.week12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3Rq6xRo8w8TJfzbb1lovV3bww6nghaA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
